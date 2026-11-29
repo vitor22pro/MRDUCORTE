@@ -5,7 +5,7 @@ const CONFIG = {
   endereco: "Endereço da barbearia a definir",
   cidade: "Cidade - Estado a definir",
   instagram: "https://instagram.com/",
-  mapa: "Brasil",
+  mapa: "-7.993613, -34.847625",
   horarios: "Consulte os horários pelo WhatsApp."
 };
 

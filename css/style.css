@@ -17,7 +17,7 @@ button{font:inherit}
 .nav-links a:hover{color:var(--gold)}
 .nav-links .nav-button{padding:12px 20px;background:var(--gold);color:#080808;font-weight:800;border-radius:3px}
 .menu-toggle{display:none;background:none;border:0;color:white;font-size:28px;cursor:pointer}
-.hero{min-height:730px;padding-top:82px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(0,0,0,.96),rgba(0,0,0,.75) 48%,rgba(0,0,0,.2)),url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=2000&q=85') center/cover no-repeat}
+.hero{min-height:730px;padding-top:82px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(0,0,0,.96),rgba(0,0,0,.75) 48%,rgba(0,0,0,.2)),url('../imagens/imagem corte 3.jpeg') center/cover no-repeat}
 .hero-content{max-width:680px;padding:80px 0}
 .eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:4px;margin-bottom:22px}
 .hero h1{font-family:'Oswald',sans-serif;font-size:clamp(52px,8vw,94px);line-height:1.03;text-transform:uppercase;margin-bottom:25px}
@@ -57,9 +57,11 @@ button{font:inherit}
 .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
 .gallery-item{height:310px;overflow:hidden;position:relative;border-radius:4px;background:var(--surface)}
 .gallery-item img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.gallery-item video{width:100%;height:100%;object-fit:cover;display:block;transition:.5s}
 .gallery-item:hover img{transform:scale(1.08)}
+.gallery-item:hover video{transform:scale(1.08)}
 .gallery-label{position:absolute;bottom:0;left:0;width:100%;padding:35px 15px 15px;background:linear-gradient(transparent,rgba(0,0,0,.9));font-family:'Oswald',sans-serif;font-size:19px}
-.cta{padding:90px 0;background:linear-gradient(rgba(0,0,0,.88),rgba(0,0,0,.88)),url('https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1600&q=80') center/cover;text-align:center}
+.cta{padding:90px 0;background:linear-gradient(rgba(0,0,0,.88),rgba(0,0,0,.88)),url('../imagens/imagem corte 1.jpeg') center/cover;text-align:center}
 .cta h2{font-family:'Oswald',sans-serif;font-size:clamp(35px,5vw,52px);margin-bottom:15px}
 .cta p{color:#ccc;margin-bottom:30px}
 .location-content{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:stretch}

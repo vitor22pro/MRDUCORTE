@@ -75,10 +75,10 @@ O cliente pode clicar no botão de agendamento e ser direcionado diretamente par
 
 1. Extraia o arquivo ZIP do projeto.
 2. Abra a pasta MR-DU-CORTE.
-3. Localize o arquivo index.html.
-4. Clique duas vezes nele para abrir o site no navegador.
+3. Abra um terminal nessa pasta e execute: `python -m http.server 8000`.
+4. Acesse `http://localhost:8000` no navegador e mantenha o terminal aberto enquanto visualiza o site.
 
-Também é possível utilizar o Visual Studio Code com a extensão Live Server para visualizar as alterações durante o desenvolvimento.
+Também é possível usar a extensão Live Server no Visual Studio Code. Abrir o HTML diretamente com duplo clique pode impedir a reprodução do vídeo.
 
 ## 6. Como personalizar o site
 
@@ -98,16 +98,24 @@ O número deve estar no formato internacional, sem espaços ou caracteres especi
 ### Alterar endereço e horários
 Localize as configurações correspondentes no arquivo js/script.js e substitua os valores de exemplo pelas informações reais da barbearia.
 
-### Adicionar fotografias
-Coloque as fotografias na pasta assets/img/ e atualize os caminhos das imagens no HTML e no CSS para utilizar os arquivos locais.
+### Adicionar fotografias e alterar fundos
+As fotos e vídeos usados atualmente pelo site ficam na pasta `imagens/`. Atualize os caminhos no HTML ou no CSS ao substituir esses arquivos.
+
+No `css/style.css`, `.hero` define o fundo de "SEU ESTILO. SUA IDENTIDADE." (atualmente `imagens/imagem corte 3.jpeg`) e `.cta` define o fundo de "SEU CORTE ESTÁ ESPERANDO." (atualmente `imagens/imagem corte 1.jpeg`). Para usar outra imagem, troque o caminho dentro de `url(...)`, por exemplo: `url('../imagens/fundo-inicio.jpg')`. Mantenha o gradiente da regra para preservar a leitura do texto.
+
+### Vídeo da galeria
+O vídeo `imagens/video corte 1.mp4` está configurado para tocar automaticamente, sem som e em loop. Na tag `<video>` em `index.html`, `autoplay`, `muted`, `loop` e `playsinline` controlam esse comportamento; `poster` indica a imagem exibida enquanto o vídeo carrega. Para trocar o vídeo, substitua o arquivo ou atualize os caminhos `src` e `poster`.
+
+### Localização no mapa
+Em `js/script.js`, o campo `mapa` aceita coordenadas no formato latitude, longitude. O ponto informado está configurado como `-7.993613, -34.847625`. Para outro local exato, copie as coordenadas do Google Maps e substitua esse valor. Atualize também `endereco` e `cidade` para mostrar o endereço correto no site.
 
 ## 7. Observações importantes
 
 - Antes de publicar o site, atualize o endereço, os horários e os preços.
-- Substitua as imagens de demonstração por fotografias reais da barbearia.
+- Confirme que as fotos e o vídeo da pasta `imagens/` foram publicados junto com o site.
 - Confira se o botão do WhatsApp está funcionando corretamente.
 - Teste o site em computadores, tablets e celulares.
-- As imagens externas utilizadas na versão inicial dependem de conexão com a internet.
+- As fontes do Google Fonts dependem de conexão com a internet.
 
 ## 8. Objetivo final
 
