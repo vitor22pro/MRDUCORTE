@@ -3,9 +3,10 @@
 const CONFIG = {
   whatsapp: "5581985472176",
   endereco: "Endereço da barbearia a definir",
-  cidade: "Cidade - Estado a definir",
-  instagram: "https://instagram.com/",
-  mapa: "-7.993613, -34.847625",
+  cidade: "Olinda-PE",
+  instagram: "https://www.instagram.com/mrd.ucorte?bqrl=b3ZoMmZzY3RrbnFh",
+  mapa:"-8.009517351561946, -34.847867260736045",
+
   horarios: "Consulte os horários pelo WhatsApp."
 };
 
